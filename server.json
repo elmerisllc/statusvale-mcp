@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.statusvale/statusvale",
+  "title": "Status Vale",
+  "description": "Public status pages and incidents: read any page, manage your own products, services and probes.",
+  "version": "1.0.2",
+  "websiteUrl": "https://statusvale.com",
+  "icons": [
+    {
+      "src": "https://statusvale.com/icon-192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    },
+    {
+      "src": "https://statusvale.com/logo.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://statusvale.com/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/elmerisllc/statusvale-mcp",
+    "source": "github"
+  }
+}
